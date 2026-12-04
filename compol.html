@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COMPOL | Junqi Qu</title>
+<meta name="description" content="How can one model simulate physical processes that influence each other?">
+<link rel="canonical" href="https://ariaqj.github.io/compol.html">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="detail-head"><div class="wrap bar"><a href="index.html" class="brand" aria-label="Junqi Qu, home">JQ<span>.</span></a><a href="index.html#publications">Publications</a><a href="index.html#talks">Talks</a><a href="index.html#contact">Contact</a></div></header>
+<main class="wrap detail" id="main"><p class="venue">Accepted at IJCNN 2026 · Neural operators</p><h1>COMPOL</h1>
+<p class="lead">How can one model simulate physical processes that influence each other?</p><p class="authors">Junqi Qu, Tao Wang, Yushun Dong, Hewei Tang and Shibo Li</p>
+<div class="links"><a href="https://arxiv.org/abs/2501.17296">arXiv</a><a href="https://arxiv.org/pdf/2501.17296">Paper (PDF)</a></div>
+<h2>Learning interactions between fields</h2>
+<p>In a reaction–diffusion system, each chemical changes both by spreading through space and by reacting with other chemicals. A model that predicts each concentration independently misses part of the dynamics.</p>
+<p>COMPOL gives each physical process its own representation. Recurrent and attention layers exchange information between these representations as the neural operator updates them. This lets the model learn which other fields matter to each prediction.</p>
+<h2>What I worked on</h2>
+<p>I led the experiments across five coupled systems, adapted the baselines and evaluated how model capacity affected the comparison. I also examined errors across spatial frequencies to see which scales were difficult to predict.</p>
+<h2>Results across five systems</h2>
+<table><caption>Mean relative L² error over five runs with 1,024 training examples. Lower is better.</caption><thead><tr><th scope="col">System</th><th scope="col">Best baseline</th><th scope="col">COMPOL</th></tr></thead>
+<tbody><tr><th scope="row">Lotka–Volterra</th><td>0.1262</td><td>0.0510</td></tr><tr><th scope="row">Belousov–Zhabotinsky</th><td>0.0022</td><td>0.0008</td></tr><tr><th scope="row">Gray–Scott</th><td>0.0042</td><td>0.0035</td></tr><tr><th scope="row">Multiphase flow</th><td>0.0137</td><td>0.0110</td></tr><tr><th scope="row">Thermo-hydro-mechanical</th><td>0.1496</td><td>0.1442</td></tr></tbody></table>
+<p>The largest relative reductions were on Belousov–Zhabotinsky (63.6%) and Lotka–Volterra (59.6%). The gain was smaller on the thermo-hydro-mechanical problem (3.6%).</p>
+<p class="credit">Each baseline value is the lowest mean among the alternatives in <a href="https://arxiv.org/pdf/2501.17296#page=4">Table I</a>. The paper reports standard deviations and a separate model capacity study.</p>
+<p class="end">Interested in this work? <a href="mailto:jq24b@fsu.edu?subject=compol">Email me</a> or <a href="https://www.linkedin.com/in/ariaqu/">connect on LinkedIn</a>.</p>
+</main><footer class="wrap"><a href="index.html">Junqi Qu</a><span>Florida State University</span></footer></body></html>
